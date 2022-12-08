@@ -1,1 +1,1 @@
-Welcome to the THURB wiki!
+Adobe Photoshop을 활용하여 디자인을 제작 하고있습니다.
